@@ -1,0 +1,9 @@
+Property,MAT-101,MAT-102,MAT-103
+Material ID 2,DEMO-FINE,DEMO-MID,DEMO-COARSE
+D5 (µm),0.14,0.25,0.38
+D10 (µm),0.17,0.3,0.45
+D50 (µm),0.29,0.53,0.85
+D90 (µm),0.49,0.96,1.59
+D95 (µm),0.57,1.14,1.9
+BET SSA (m²/g),0.056,0.056,0.078
+Tap Density (g/cm³),,,
